@@ -11,6 +11,7 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Actions:
     * Create Units
     * Hold Units
+  * Properties
     * Attackable (can be attacked by an Army General); If the Town Center is housing an Army General, defensive army is bigger
     * Defend (has a defense radius to any Units near by that get attacked, depending on the distance can send army units for battle screen)
   * Resources:
@@ -23,6 +24,7 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
     * Can lead a number of units (used for attacking/defending)
     * Move on meta map
     * Attack other Entities
+  * Properties
     * Attackable (can be attacked by an Army General)
     * Defend (has a defense radius to any Units near by that get attacked, depending on the distance can send army units for battle screen)
   * Resources:
@@ -34,15 +36,17 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Actions:
     * Trade between Town Centers (certain merchants are better at trading certain resources; trading happens automatically? if so, resources should be 'generated' and not actually 'traded'/swapped)
     * Move on the meta map
+  * Properties
     * Attackable (no battle screen, they would just get killed, cost the Army General action points)
 * Worker
   * Actions:
     * Build Town Center
     * Build roads (roads cost less action points to move on, where as rough terrain cost many action points)
     * Move on the meta map
-    * Attackable (no battle screen, they would just get killed, cost the Army General action points)
-    * If housed in town center, increases production of resource(mine, farm, ?)
     * Take Resources from Town Center (used to build new Town Centers)
+  * Properties
+    * Attackable (no battle screen, they would just get killed, cost the Army General action points)
+    * If housed in town center, increases production of resources
   * Resources
     * Gold (holds X amount of gold/material in order to build a Town Center)
     * Material
