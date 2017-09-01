@@ -14,6 +14,8 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Properties
     * Attackable (can be attacked by an Army General); If the Town Center is housing an Army General, defensive army is bigger
     * Defend (has a defense radius to any Units near by that get attacked, depending on the distance can send army units for battle screen)
+    * Can house at most one Army General at a time
+    * Has max total number of units it can house 
   * Resources:
     * Population (depending on population count, impacts cap of units you can create)
     * Gold (creating anything costs gold)
