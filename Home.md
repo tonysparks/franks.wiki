@@ -10,12 +10,11 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
 * Town Center
   * Actions:
     * Create Units
-    * Hold Units
   * Properties
     * Attackable (can be attacked by an Army General); If the Town Center is housing an Army General, defensive army is bigger
     * Defend (has a defense radius to any Units near by that get attacked, depending on the distance can send army units for battle screen)
     * Can house at most one Army General at a time
-    * Has max total number of units it can house 
+    * Houses Units; has max total number of units it can house 
   * Resources:
     * Population (depending on population count, impacts cap of units you can create)
     * Gold (creating anything costs gold)
@@ -23,15 +22,14 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
     * Material (creating anything costs material -- is this redundant w/ gold?)
 * Army General
   * Actions:
-    * Can lead a number of units (used for attacking/defending)
     * Move on meta map
     * Attack other Entities
   * Properties
     * Attackable (can be attacked by an Army General)
     * Defend (has a defense radius to any Units near by that get attacked, depending on the distance can send army units for battle screen)
+    * Houses Units; has max total number of units it can house 
   * Resources:
-    * Max number of units it can lead/house
-    * Gold (for bartering?)
+    * Gold 
     * Food (required to feed the army, can only carry so much; earns points to increase capacity)
     * Materials (weapon repair? building camps; ditto of food)
 * Merchant
@@ -68,6 +66,6 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
 ## Resource Management
 * Acquired by
   * Trade (Merchants trading between Town Centers) - Earns Gold, Material, Food (Depends on the size of Town Center, but should be large earnings as it takes more turns to complete)
-  * Pillage (Army Generals attacking other Town Centers) (the bigger the Town Center, the better the spoils)
+  * Pillage (Army Generals attacking other Town Centers or winning a battle) (the bigger the Town Center, the better the spoils)
   * Housing Workers (give little production per unit)
    
