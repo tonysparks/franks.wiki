@@ -11,7 +11,7 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Actions:
     * Create Units
     * Hold Units
-    * Defend (can be attacked by an Army General); If the Town Center is hold a Army General, defensive army has bigger capacity
+    * Defend (can be attacked by an Army General); If the Town Center is housing an Army General, defensive army is bigger
   * Resources:
     * Population (depending on population count, impacts cap of units you can create)
     * Gold (creating anything costs gold)
@@ -24,6 +24,7 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
     * Attack other Entities
     * Defend (can be attacked by an Army General)
   * Resources:
+    * Max number of units it can lead/house
     * Gold (for bartering?)
     * Food (required to feed the army, can only carry so much; earns points to increase capacity)
     * Materials (weapon repair? building camps; ditto of food)
@@ -31,12 +32,13 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Actions:
     * Trade between Town Centers (certain merchants are better at trading certain resources; trading happens automatically? if so, resources should be 'generated' and not actually 'traded'/swapped)
     * Move on the meta map
-    * Defend (no battle screen, they would just get killed, cost the Army General movement points)
+    * Defend (no battle screen, they would just get killed, cost the Army General action points)
 * Worker
   * Actions:
     * Build Town Center
+    * Build roads (roads cost less action points to move on, where as rough terrain cost many action points)
     * Move on the meta map
-    * Defend (no battle screen, they would just get killed, cost the Army General movement points)
+    * Defend (no battle screen, they would just get killed, cost the Army General action points)
     * If housed in town center, increases production of resource(mine, farm, ?)
     * Take Resources from Town Center (used to build new Town Centers)
   * Resources
@@ -46,12 +48,18 @@ Entities is any object in the game.  A unit is a moveable object (general, worke
   * Actions (Battle field units)
     * Housed in either Town Center or Army General
 
-==Unit Creation
+## Unit Creation
 * Only Town Centers can create units
 * Town Centers have a max capacity of units it can hold based on its population
 * To create a unit costs Gold, Material - amounts vary depending on unit
 * Army General, Merchant, Worker may leave Town Center.  Army Units may only leave if housed by an Army General
 * Only one Army General may be in a Town Center at once
 * Town Center can have Army units without an Army General
-*
+* Population grows with each turn (rate of growth is impacted by Resources)
+
+## Resource Management
+* Acquired by
+  * Trade (Merchants trading between Town Centers) - Earns Gold, Material, Food (Depends on the size of Town Center, but should be large earnings as it takes more turns to complete)
+  * Pillage (Army Generals attacking other Town Centers) (the bigger the Town Center, the better the spoils)
+  * Housing Workers (give little production per unit)
    
